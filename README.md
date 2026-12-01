@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Moved to [BiteFoundry/bitefoundry-kit](https://github.com/BiteFoundry/bitefoundry-kit)** (archived read-only to preserve historical Cargo.lock commit SHA reproducibility).
+
 # bitefoundry-sqlite
 
 Shared thin, non-ORM SQLite helper for BiteFoundry applications — WAL configuration, bounded concurrent reader pool with RAII guards, transactional `user_version` migrations, and FTS5 (`trigram` / `unicode61`) + CJK/short-query `LIKE` fallback utilities.
